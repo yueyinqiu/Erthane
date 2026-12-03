@@ -6,6 +6,7 @@
     {
       device = "/swapfile";
       options = [ "discard" ];
+      size = 16 * 1024;
     }
   ];
 }
