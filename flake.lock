@@ -1,5 +1,20 @@
 {
   "nodes": {
+    "emptty": {
+      "locked": {
+        "lastModified": 1797179457,
+        "narHash": "sha256-mlDG4XBMk9TRkBodvK76sHbyuftH5QUsl2ygqTCfvKg=",
+        "owner": "yueyinqiu",
+        "repo": "NixosEmptty",
+        "rev": "0f1e10acb11c63f80c052b052526752554950d8e",
+        "type": "github"
+      },
+      "original": {
+        "owner": "yueyinqiu",
+        "repo": "NixosEmptty",
+        "type": "github"
+      }
+    },
     "import-tree": {
       "locked": {
         "lastModified": 1788467110,
@@ -116,6 +131,7 @@
     },
     "root": {
       "inputs": {
+        "emptty": "emptty",
         "import-tree": "import-tree",
         "nix-daemon-proxy-switchboard": "nix-daemon-proxy-switchboard",
         "nixos-hardware": "nixos-hardware",
