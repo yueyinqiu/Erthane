@@ -2,11 +2,11 @@
   "nodes": {
     "emptty": {
       "locked": {
-        "lastModified": 1797179457,
-        "narHash": "sha256-mlDG4XBMk9TRkBodvK76sHbyuftH5QUsl2ygqTCfvKg=",
+        "lastModified": 1797239805,
+        "narHash": "sha256-rgpdyvKTYtJ4xzzxd0V4BOS7px4tYwR4UfYEdJmnDcM=",
         "owner": "yueyinqiu",
         "repo": "NixosEmptty",
-        "rev": "0f1e10acb11c63f80c052b052526752554950d8e",
+        "rev": "36e529da1f81b9ff1d0e4437ffa3a23d798b1a83",
         "type": "github"
       },
       "original": {
