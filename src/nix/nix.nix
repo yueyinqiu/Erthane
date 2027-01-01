@@ -5,16 +5,14 @@
     "flakes"
   ];
 
-  nix.settings.substituters = [
+  nix.settings.trusted-substituters = [
     "https://mirror.nju.edu.cn/nix-channels/store"
     "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
     "https://mirrors.cernet.edu.cn/nix-channels/store"
     "https://mirrors.ustc.edu.cn/nix-channels/store"
-    # "https://mirrors.cqupt.edu.cn/nix-channels/store"
-    # "https://mirror.sjtu.edu.cn/nix-channels/store"
-  ];
-
-  nix.settings.trusted-substituters = [
+    "https://mirrors.cqupt.edu.cn/nix-channels/store"
+    "https://mirror.sjtu.edu.cn/nix-channels/store"
+    
     "https://yueyinqiu.cachix.org"
     "https://nix-community.cachix.org"
     "https://devenv.cachix.org"
