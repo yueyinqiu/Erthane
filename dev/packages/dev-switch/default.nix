@@ -10,7 +10,6 @@ pkgs.writeShellApplication {
     pkgs.nixos-rebuild
   ];
   text = ''
-    path=$(nixos-rebuild build --flake .)
-    run0 nixos-rebuild switch --store-path "$path"
+    nixos-rebuild switch --flake . --sudo
   '';
 }
